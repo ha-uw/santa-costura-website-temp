@@ -1,1 +1,3 @@
-# santa-costura-website-temp
+# Atelier Santa Costura
+
+Temporary website for Atelier Santa Costura.

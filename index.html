@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Atelier Santa Costura — nosso site está em construção. Entre em contato pelas nossas redes sociais."
+    />
+    <title>Atelier Santa Costura | Em construção</title>
+    <link rel="icon" type="image/png" href="./assets/favicon.png" />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        min-height: 100%;
+      }
+      body {
+        min-width: 280px;
+        min-height: 100vh;
+        min-height: 100svh;
+        margin: 0;
+        display: grid;
+        place-items: center;
+        padding: 2rem 1.5rem;
+        background: #f7f8f7;
+        color: #242b29;
+        font-family: Arial, Helvetica, sans-serif;
+        text-align: center;
+      }
+      main {
+        width: min(100%, 34rem);
+      }
+      .logo {
+        display: block;
+        width: min(11rem, 65%);
+        height: auto;
+        margin: 0 auto 3rem;
+      }
+      .eyebrow {
+        margin: 0 0 1rem;
+        color: #53776b;
+        font-size: 0.875rem;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+      .message {
+        margin: 1.5rem auto 0;
+        color: #58625e;
+        font-size: 1rem;
+        line-height: 1.7;
+      }
+      .message p {
+        margin: 0.4rem 0;
+      }
+      .contact {
+        margin-top: 2rem;
+      }
+      h2 {
+        margin: 0 0 1rem;
+        font-size: 1rem;
+        font-weight: 600;
+      }
+      .links {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+      }
+      .links a {
+        min-width: 9rem;
+        padding: 0.85rem 1.15rem;
+        border: 1px solid transparent;
+        border-radius: 0.35rem;
+        background: #f2c6a5;
+        color: #27332e;
+        font-size: 0.95rem;
+        font-weight: 600;
+        text-decoration: none;
+        transition: filter 0.15s;
+      }
+      .links a:hover {
+        filter: brightness(0.95);
+      }
+      .links a:focus-visible {
+        outline: 3px solid #7ac0ab;
+        outline-offset: 3px;
+      }
+      @media (max-width: 360px) {
+        .links a {
+          flex: 1 1 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <img class="logo" src="./assets/logo.png" alt="Atelier Santa Costura" />
+      <p class="eyebrow">Em breve · Coming soon</p>
+      <div class="message">
+        <p>Nosso site está em construção. Enquanto isso, fale com a gente!</p>
+        <p lang="en">
+          Our website is under construction. In the meantime, we'd love to hear
+          from you.
+        </p>
+      </div>
+      <section class="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Entre em contato</h2>
+        <div class="links">
+          <a href="https://www.instagram.com/ateliersantacostura/">Instagram</a>
+          <a href="https://www.facebook.com/ateliersantacostura/">Facebook</a>
+          <a href="https://wa.me/351910271498">WhatsApp</a>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
