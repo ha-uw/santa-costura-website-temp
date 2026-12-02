@@ -46,8 +46,23 @@
         letter-spacing: 0.12em;
         text-transform: uppercase;
       }
+      .message,
+      .contact {
+        position: relative;
+        margin: 2rem auto 0;
+        padding-top: 2rem;
+      }
+      .message::before,
+      .contact::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 50%;
+        width: 4rem;
+        border-top: 1px solid #e3e0dc;
+        transform: translateX(-50%);
+      }
       .message {
-        margin: 1.5rem auto 0;
         color: #58625e;
         font-size: 1rem;
         line-height: 1.7;
@@ -55,12 +70,22 @@
       .message p {
         margin: 0.4rem 0;
       }
-      .contact {
-        margin-top: 2rem;
-      }
       h2 {
         margin: 0 0 1rem;
         font-size: 1rem;
+        font-weight: 600;
+      }
+      .phone {
+        margin: 0 0 1.25rem;
+        font-size: 1rem;
+      }
+      .phone a {
+        color: inherit;
+        font-weight: 600;
+      }
+      h3 {
+        margin: 0 0 0.75rem;
+        font-size: 0.85rem;
         font-weight: 600;
       }
       .links {
@@ -88,6 +113,15 @@
         outline: 3px solid #7ac0ab;
         outline-offset: 3px;
       }
+      .details {
+        margin: 0 0 1.5rem;
+        font-size: 0.9rem;
+        font-style: normal;
+        line-height: 1.6;
+      }
+      .details a {
+        color: inherit;
+      }
       @media (max-width: 360px) {
         .links a {
           flex: 1 1 100%;
@@ -108,7 +142,15 @@
       </div>
       <section class="contact" aria-labelledby="contact-title">
         <h2 id="contact-title">Entre em contato</h2>
-        <div class="links">
+        <p class="phone">
+          Telefone: <a href="tel:+351910271498">+351 910 271 498</a>
+        </p>
+        <address class="details">
+          Rua de Aníbal Cunha, 29<br />
+          Cedofeita, Porto - Portugal
+        </address>
+        <h3 id="social-title">Redes sociais</h3>
+        <div class="links" aria-labelledby="social-title">
           <a href="https://www.instagram.com/ateliersantacostura/">Instagram</a>
           <a href="https://www.facebook.com/ateliersantacostura/">Facebook</a>
           <a href="https://wa.me/351910271498">WhatsApp</a>
