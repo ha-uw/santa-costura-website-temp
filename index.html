@@ -46,17 +46,29 @@
         letter-spacing: 0.12em;
         text-transform: uppercase;
       }
+      .message,
+      .contact {
+        position: relative;
+        margin: 2rem auto 0;
+        padding-top: 2rem;
+      }
+      .message::before,
+      .contact::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 50%;
+        width: 4rem;
+        border-top: 1px solid #e3e0dc;
+        transform: translateX(-50%);
+      }
       .message {
-        margin: 1.5rem auto 0;
         color: #58625e;
         font-size: 1rem;
         line-height: 1.7;
       }
       .message p {
         margin: 0.4rem 0;
-      }
-      .contact {
-        margin-top: 2rem;
       }
       h2 {
         margin: 0 0 1rem;
